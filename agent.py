@@ -112,4 +112,14 @@ PRD:
                     st.error("The AI returned an empty response.")
 
             except Exception as e:
-                st.error(f"Analysis failed: {e}")
+                st.error(f"Analysis failed: {e}")  
+                st.markdown(
+    """
+    <div style="text-align: right; color: gray; font-size: 12px;">
+        <strong>Made by Abu Bakar Hasan</strong><br>
+        Universal PRD Analysis AI
+    </div>
+    """,
+    unsafe_allow_html=True
+)
+                
