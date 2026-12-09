@@ -529,15 +529,27 @@ PRD TO ASSESS:
 
                 report = response.text
 
-                if report:
+               
+if report:
 
-                    st.success("PRD assessment completed!")
+    st.success("PRD assessment completed successfully!")
 
-                    st.divider()
+    st.divider()
 
-                    st.subheader("📊 PRD Assessment Report")
+    st.markdown(
+        '<div class="section-heading">📊 Assessment Results</div>',
+        unsafe_allow_html=True
+    )
 
-                    st.markdown(report)
+    st.caption(
+        "AI-generated validation and verification report "
+        "for your submitted Product Requirements Document."
+    )
+
+    with st.container(border=True):
+        st.markdown(report)
+
+
 
                     st.download_button(
                         label="⬇️ Download Assessment Report",
