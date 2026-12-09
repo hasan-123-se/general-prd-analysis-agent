@@ -172,24 +172,36 @@ Calculate an overall score out of 10.
 
 SCORING ACCURACY RULES
 
-- Calculate the total by adding all ten dimension scores.
-- Divide the total by 10 to get the average out of 5.
-- Multiply the average by 2 to get the score out of 10.
-- Use the exact calculated score consistently everywhere.
-- Never show different overall scores in the heading,
-  scorecard, executive summary, or conclusion.
-- Verify the arithmetic before generating the final report.
+- Calculate all ten dimension scores accurately.
+- Each dimension has a maximum score of 5.
+- Maximum total score is 50.
+- Overall score = (Total Score / 50) * 10.
+- Never round the score down arbitrarily.
+- Use one consistent score throughout the report.
+- Show the calculation step by step.
+- Verify all arithmetic before generating the report.
 
 RECOMMENDATION ACCURACY RULES
 
-- Clearly label all proposed numbers and targets as
-  illustrative recommendations when they are not
-  supported by PRD evidence.
-- Never present suggested timelines as verified facts.
-- Do not call a timeline impossible without sufficient
-  evidence about team size, resources, and complexity.
-- Explain uncertainty and identify assumptions.
-- Separate existing PRD facts from proposed improvements.
+- Never invent customer research, baselines, or targets.
+- Any proposed numerical target must be labelled
+  as an illustrative recommendation.
+- Clearly distinguish PRD facts from assumptions.
+- Do not present suggested timelines as verified facts.
+- Do not declare a timeline impossible without
+  sufficient team and resource information.
+- Use evidence-based language.
+- Explain uncertainty and missing information.
+
+FEATURE MAPPING RULES
+
+For every major feature:
+- Identify the stated user problem.
+- Identify the stated business objective.
+- If either is missing, write "Not Provided".
+- Identify whether the feature is core, secondary,
+  or potentially unnecessary for the MVP.
+- Explain the reasoning behind the classification.
 
 Use the average of the ten dimension scores,
 divided by 5 and multiplied by 10.
