@@ -548,11 +548,14 @@ PRD TO ASSESS:
 
                 report = response.text
 
+
                 if report:
-                         st.markdown(
+
+                    st.markdown(
                         '<div id="assessment-reports"></div>',
                         unsafe_allow_html=True
                     )
+
                     st.success("PRD assessment completed successfully!")
 
                     st.divider()
@@ -576,6 +579,7 @@ PRD TO ASSESS:
                         file_name="PRD_Assessment_Report.md",
                         mime="text/markdown"
                     )
+
 
                 else:
                     st.error("The AI returned an empty response.")
