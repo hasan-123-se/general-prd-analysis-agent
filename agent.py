@@ -519,7 +519,7 @@ PRD TO ASSESS:
 {prd}
 """
 
-        with st.spinner("AI is validating and verifying your PRD..."):
+               with st.spinner("AI is validating and verifying your PRD..."):
 
             try:
                 response = client.models.generate_content(
@@ -529,27 +529,24 @@ PRD TO ASSESS:
 
                 report = response.text
 
-               
-if report:
+                if report:
 
-    st.success("PRD assessment completed successfully!")
+                    st.success("PRD assessment completed successfully!")
 
-    st.divider()
+                    st.divider()
 
-    st.markdown(
-        '<div class="section-heading">📊 Assessment Results</div>',
-        unsafe_allow_html=True
-    )
+                    st.markdown(
+                        '<div class="section-heading">📊 Assessment Results</div>',
+                        unsafe_allow_html=True
+                    )
 
-    st.caption(
-        "AI-generated validation and verification report "
-        "for your submitted Product Requirements Document."
-    )
+                    st.caption(
+                        "AI-generated validation and verification report "
+                        "for your submitted Product Requirements Document."
+                    )
 
-    with st.container(border=True):
-        st.markdown(report)
-
-
+                    with st.container(border=True):
+                        st.markdown(report)
 
                     st.download_button(
                         label="⬇️ Download Assessment Report",
