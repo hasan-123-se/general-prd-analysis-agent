@@ -73,7 +73,7 @@ universal-prd-agent/
 
 ```text
 streamlit
-google-gemini
+google-genai
 ```
 
  API Configuration
