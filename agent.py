@@ -140,19 +140,48 @@ if not api_key:
 
 client = genai.Client(api_key=api_key)
 
+
 st.divider()
 
-st.subheader("📄 Submit Your Product Requirements Document")
-
-uploaded_file = st.file_uploader(
-    "Upload a text-based PRD file",
-    type=["txt", "md"]
+st.markdown(
+    '<div class="section-heading">📄 Submit Your PRD</div>',
+    unsafe_allow_html=True
 )
 
+st.caption(
+    "Upload your Product Requirements Document or paste its contents below."
+)
+
+col1, col2 = st.columns([1, 1])
+
+with col1:
+    st.markdown("### 📁 Upload PRD")
+    uploaded_file = st.file_uploader(
+        "Choose a PRD file",
+        type=["txt", "md"],
+        help="Supported formats: TXT and Markdown"
+    )
+
+    if uploaded_file:
+        st.success(f"File uploaded: {uploaded_file.name}")
+
+with col2:
+    st.markdown("### 🤖 Assessment Coverage")
+    st.markdown("""
+    - Product-market fit validation
+    - User problem and business value
+    - PRD completeness and consistency
+    - Requirements and acceptance criteria
+    - KPI and metric measurability
+    """)
+
+st.markdown("### 📝 PRD Content")
+
 prd = st.text_area(
-    "Or paste your PRD here",
-    height=300,
-    placeholder="Paste your complete Product Requirements Document..."
+    "Paste your complete PRD",
+    height=280,
+    placeholder="Paste your Product Requirements Document here...",
+    help="You can upload a file above or paste your PRD directly."
 )
 
 if uploaded_file:
@@ -163,6 +192,10 @@ if uploaded_file:
 
     if not prd.strip():
         prd = file_content
+
+st.divider()
+
+
 
 if st.button("🔍 Assess PRD", type="primary"):
 
