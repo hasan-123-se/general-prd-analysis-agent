@@ -197,7 +197,13 @@ st.divider()
 
 
 
-if st.button("🔍 Assess PRD", type="primary"):
+st.markdown("### 🚀 Run AI Assessment")
+
+if st.button(
+    "🔍 Analyze PRD",
+    type="primary",
+    use_container_width=True
+):
 
     if not prd.strip():
         st.warning("Please upload or paste a PRD first.")
