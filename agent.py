@@ -86,6 +86,8 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
+
+
 # SIDEBAR
 with st.sidebar:
     st.markdown("## 📋 PRD AI Agent")
@@ -93,9 +95,18 @@ with st.sidebar:
     st.divider()
 
     st.markdown("### Navigation")
-    st.markdown("🏠 Dashboard")
-    st.markdown("📄 PRD Assessment")
-    st.markdown("📊 Assessment Reports")
+
+    st.markdown(
+        "[🏠 Dashboard](#dashboard)"
+    )
+
+    st.markdown(
+        "[📄 PRD Assessment](#prd-assessment)"
+    )
+
+    st.markdown(
+        "[📊 Assessment Reports](#assessment-reports)"
+    )
 
     st.divider()
     st.markdown("### Agent Capabilities")
@@ -108,7 +119,12 @@ with st.sidebar:
     st.caption("Version 1.0")
     st.caption("Made by Abu Bakar Hasan")
 
+
+
 # MAIN DASHBOARD HEADER
+st.markdown(
+    '<div id="dashboard"></div>', unsafe_allow_html=True
+)
 st.markdown(
     '<div class="main-title">Universal PRD Assessment</div>',
     unsafe_allow_html=True
@@ -142,7 +158,9 @@ client = genai.Client(api_key=api_key)
 
 
 st.divider()
-
+st.markdown(
+    '<div id="prd-assessment"></div>', unsafe_allow_html=True
+)
 st.markdown(
     '<div class="section-heading">📄 Submit Your PRD</div>',
     unsafe_allow_html=True
@@ -531,6 +549,10 @@ PRD TO ASSESS:
                 report = response.text
 
                 if report:
+                         st.markdown(
+                        '<div id="assessment-reports"></div>',
+                        unsafe_allow_html=True
+                    )
                     st.success("PRD assessment completed successfully!")
 
                     st.divider()
