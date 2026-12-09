@@ -325,6 +325,47 @@ FINAL REPORT QUALITY CONTROL
 - Ensure all scores match throughout the report.
 - Label all recommendations clearly.
 - Reference actual PRD evidence.
+
+FIXED SCORING FRAMEWORK
+
+Use exactly these 10 assessment dimensions in every report:
+
+VALIDATION:
+1. Product-Market Fit Evidence
+2. User Problem Clarity
+3. Business Value
+4. Customer Alignment
+5. Problem-Solution Alignment
+
+VERIFICATION:
+6. PRD Completeness
+7. Internal Consistency
+8. Requirement Clarity
+9. Acceptance Criteria Quality
+10. Metric Measurability
+
+SCORING RULES:
+- Each dimension must receive a score from 0 to 5.
+- Maximum total score is always 50.
+- Add all 10 scores to calculate the total.
+- Overall score = (Total / 50) * 10.
+- Use the same scores and total in every report section.
+- Executive Summary score must exactly match
+  the final calculated score.
+- Never generate contradictory scores.
+- Do not change dimension names or order.
+- Before displaying the report, independently
+  verify the total and overall score.
+
+REPORT QUALITY:
+- Do not call a timeline impossible without
+  sufficient project information.
+- Label suggested timelines as illustrative.
+- Assess security, privacy, error handling,
+  and user journeys where relevant.
+- Keep facts, assumptions, and recommendations
+  clearly separated.
+
 PRD TO ASSESS:
 
 {prd}
