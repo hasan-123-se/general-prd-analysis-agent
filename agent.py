@@ -289,7 +289,42 @@ IMPORTANT RULES
 - Use professional, clear English.
 - If the PRD is short or incomplete, assess available
   evidence honestly instead of fabricating details.
+FINAL REPORT QUALITY CONTROL
 
+1. SCORE CONSISTENCY
+- Calculate Total Score / 50 × 10.
+- For 7/50, the score must be 1.4/10.
+- Display the same score in the Executive Summary,
+  Scorecard, and Final Assessment.
+- Never replace 1.4 with 1.0.
+
+2. FEATURE MAPPING
+- Do not mark the user problem as "Not Provided"
+  when a general problem statement exists.
+- Write: "General problem stated; specific
+  feature-level connection not established
+  by PRD evidence."
+- Distinguish stated problems from validated
+  customer pain points.
+
+3. ILLUSTRATIVE RECOMMENDATIONS
+- Never invent customer research, statistics,
+  baselines, or targets.
+- Label every proposed number:
+  "Illustrative Recommendation — Not verified data."
+- Keep original PRD facts separate from suggestions.
+
+4. PROFESSIONAL LANGUAGE
+- Avoid unsupported absolute claims.
+- Replace "guarantees failure" with
+  "creates a high risk of failure."
+- Explain uncertainty and missing evidence.
+
+5. FINAL VALIDATION
+- Verify all calculations.
+- Ensure all scores match throughout the report.
+- Label all recommendations clearly.
+- Reference actual PRD evidence.
 PRD TO ASSESS:
 
 {prd}
