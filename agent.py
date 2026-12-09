@@ -9,12 +9,121 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("📋 Universal PRD Assessment AI Agent")
+# PROFESSIONAL DASHBOARD THEME
+st.markdown("""
+<style>
+    .stApp {
+        background-color: #F5F7FB;
+    }
 
-st.write(
-    "A professional AI agent that validates and verifies "
-    "Product Requirements Documents across any industry."
+    [data-testid="stSidebar"] {
+        background-color: #101B33;
+    }
+
+    [data-testid="stSidebar"] * {
+        color: #FFFFFF !important;
+    }
+
+    .main-title {
+        font-size: 34px;
+        font-weight: 750;
+        color: #14213D;
+        margin-bottom: 5px;
+    }
+
+    .subtitle {
+        font-size: 15px;
+        color: #64748B;
+        margin-bottom: 24px;
+    }
+
+    .section-heading {
+        color: #14213D;
+        font-size: 21px;
+        font-weight: 700;
+        margin-top: 10px;
+    }
+
+    .info-card {
+        background: #FFFFFF;
+        padding: 20px;
+        border-radius: 12px;
+        border: 1px solid #E2E8F0;
+        margin-bottom: 15px;
+    }
+
+    div.stButton > button {
+        background-color: #2563EB;
+        color: white;
+        border-radius: 8px;
+        border: none;
+        padding: 10px 22px;
+        font-weight: 600;
+    }
+
+    div.stButton > button:hover {
+        background-color: #1D4ED8;
+        color: white;
+        border: none;
+    }
+
+    div[data-testid="stFileUploader"] {
+        background: white;
+        padding: 15px;
+        border-radius: 10px;
+        border: 1px dashed #94A3B8;
+    }
+
+    div[data-testid="stTextArea"] textarea {
+        background-color: white;
+        border-radius: 9px;
+        border: 1px solid #CBD5E1;
+    }
+
+    hr {
+        border-color: #E2E8F0;
+    }
+</style>
+""", unsafe_allow_html=True)
+
+# SIDEBAR
+with st.sidebar:
+    st.markdown("## 📋 PRD AI Agent")
+    st.caption("PRODUCT INTELLIGENCE PLATFORM")
+    st.divider()
+
+    st.markdown("### Navigation")
+    st.markdown("🏠 Dashboard")
+    st.markdown("📄 PRD Assessment")
+    st.markdown("📊 Assessment Reports")
+
+    st.divider()
+    st.markdown("### Agent Capabilities")
+    st.markdown("✓ Product Validation")
+    st.markdown("✓ PRD Verification")
+    st.markdown("✓ Quality Scoring")
+    st.markdown("✓ Actionable Recommendations")
+
+    st.divider()
+    st.caption("Version 1.0")
+    st.caption("Made by Abu Bakar Hasan")
+
+# MAIN DASHBOARD HEADER
+st.markdown(
+    '<div class="main-title">Universal PRD Assessment</div>',
+    unsafe_allow_html=True
 )
+
+st.markdown(
+    '<div class="subtitle">'
+    'AI-powered product validation and requirements verification '
+    'across any industry.'
+    '</div>',
+    unsafe_allow_html=True
+)
+
+st.divider()
+
 
 # Secure API key configuration
 try:
