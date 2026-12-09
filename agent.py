@@ -519,7 +519,8 @@ PRD TO ASSESS:
 {prd}
 """
 
-               with st.spinner("AI is validating and verifying your PRD..."):
+             
+        with st.spinner("AI is validating and verifying your PRD..."):
 
             try:
                 response = client.models.generate_content(
@@ -530,7 +531,6 @@ PRD TO ASSESS:
                 report = response.text
 
                 if report:
-
                     st.success("PRD assessment completed successfully!")
 
                     st.divider()
@@ -560,6 +560,7 @@ PRD TO ASSESS:
 
             except Exception as e:
                 st.error(f"Assessment failed: {e}")
+
 
 # Creator credit — displayed at the bottom
 st.markdown("---")
