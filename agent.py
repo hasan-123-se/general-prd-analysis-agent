@@ -203,6 +203,34 @@ For every major feature:
   or potentially unnecessary for the MVP.
 - Explain the reasoning behind the classification.
 
+EVIDENCE AND FEATURE MAPPING ACCURACY
+
+- Do not mark a user problem as Not Provided if
+  the PRD contains a general problem statement.
+- Instead, quote the stated problem and evaluate
+  whether it is specific enough.
+- Distinguish between a stated problem and a
+  validated customer pain point.
+- Never claim that a feature solves a problem
+  unless the PRD provides supporting evidence.
+- Mark unsupported feature alignment as
+  "Not Established by PRD Evidence".
+
+PROFESSIONAL REPORT LANGUAGE
+
+- Avoid absolute statements such as
+  "guarantees project failure" or
+  "physically impossible".
+- Use evidence-based phrases such as
+  "high risk", "highly unrealistic based on
+  the stated scope", or "feasibility unverified".
+- Explain what information is missing.
+- Label all invented example numbers as
+  illustrative recommendations only.
+- Never present suggested timelines as
+  confirmed project estimates.
+
+
 Use the average of the ten dimension scores,
 divided by 5 and multiplied by 10.
 Explain the calculation.
