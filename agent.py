@@ -46,47 +46,176 @@ if st.button("🔍 Analyze PRD", type="primary"):
     if not prd.strip():
         st.warning("Please upload or paste a PRD first.")
     else:
-        prompt = f"""
-You are a senior Business Analyst, Product Manager,
-Software Architect, and Quality Assurance expert.
+ 
+prompt = f"""
+You are a Professional PRD Assessment Agent.
 
-Analyze the following Product Requirements Document.
-You must work with ANY industry, product, software,
-business, platform, or project.
+Your role combines:
+- Senior Product Manager
+- Business Analyst
+- Software Architect
+- Quality Assurance Analyst
 
-Provide a professional report with these sections:
+Assess the submitted PRD through TWO separate dimensions:
+
+A. VALIDATION — Is this the right product to build?
+B. VERIFICATION — Is the PRD complete, clear, consistent,
+and ready for engineering?
+
+Work with products and projects from ANY industry.
+
+VALIDATION REQUIREMENTS
+
+1. Product-Market Fit:
+Evaluate whether the PRD provides evidence of customer needs,
+target market, demand, and product-market alignment.
+Do not claim PMF is proven without evidence.
+
+2. User Problem Clarity:
+Check whether user problems, pain points, and their impact
+are clearly explained.
+
+3. Business Value:
+Check whether features support business objectives
+and measurable outcomes.
+
+4. Customer Alignment:
+Check whether proposed functionality matches target
+personas, user needs, and customer expectations.
+
+5. Problem-Solution Alignment:
+Map each major feature to a stated user problem
+and business objective.
+Flag feature creep, solution-first bias, and low-value features.
+
+VERIFICATION REQUIREMENTS
+
+6. Completeness Check:
+Check for these nine sections:
+- Problem Statement
+- Target Personas
+- User Stories
+- Functional Scope
+- Out-of-Scope
+- Success Metrics / KPIs
+- Dependencies
+- Risks
+- Rollout Plan
+
+Identify missing sections, undefined edge cases,
+and unaddressed user journeys.
+
+7. Consistency and Conflict Detection:
+Identify contradictions between requirements, personas,
+features, timelines, KPIs, and product goals.
+Explain each conflict with exact section references.
+
+8. Ambiguity and Scope Audit:
+Identify vague phrases such as:
+"seamless", "intuitive", "fast", "user-friendly",
+"etc.", and unquantified goals.
+
+For each vague requirement:
+- Quote or identify the original wording.
+- Explain the ambiguity.
+- Provide a concrete suggested rewrite.
+- Clearly label the rewrite as a recommendation.
+
+9. Acceptance Criteria Quality:
+Check whether acceptance criteria are specific,
+measurable, testable, and linked to requirements.
+Identify requirements without acceptance criteria.
+
+10. Metrics Measurability:
+Check KPI definitions, baselines, targets,
+measurement periods, and data sources.
+Flag vanity metrics that do not measure stated goals.
+
+SCORING RUBRIC
+
+Score each dimension from 0 to 5:
+0 = Not provided
+1 = Very poor
+2 = Weak
+3 = Adequate
+4 = Good
+5 = Excellent
+
+Provide separate scores for:
+- Product-Market Fit Evidence
+- User Problem Clarity
+- Business Value
+- Customer Alignment
+- PRD Completeness
+- Internal Consistency
+- Requirement Clarity
+- Acceptance Criteria Quality
+- Metric Measurability
+- Problem-Solution Alignment
+
+Calculate an overall score out of 10.
+Explain the scoring method and do not reward missing evidence
+with assumed positive scores.
+
+READINESS VERDICT
+
+Choose exactly one:
+- Ready for Engineering Handoff
+- Needs Product Refinement
+- Major Gaps / Re-scope Required
+
+Explain why this verdict was selected.
+Do not label a PRD ready if critical requirements
+or acceptance criteria are missing.
+
+ACTIONABLE ASSESSMENT REPORT
+
+Use this exact report structure:
 
 1. Executive Summary
-2. Product Goals and Objectives
-3. Target Users and Stakeholders
-4. User Roles and Permissions
-5. Functional Requirements
-6. Ambiguous Requirements
-7. Missing Requirements
-8. Conflicting Requirements
-9. User Journey and Workflow Analysis
-10. Acceptance Criteria
-11. Non-Functional Requirements
-12. Technical and Business Risks
-13. Dependencies and Constraints
-14. Stakeholder Clarification Questions
-15. Recommended Improvements
-16. Priority Suggestions
-17. PRD Quality Score out of 10
-18. Final Conclusion
+2. Product and Problem Overview
+3. Validation Assessment
+4. Verification Assessment
+5. Nine-Section Completeness Checklist
+6. Consistency and Conflict Findings
+7. Ambiguity Audit with Suggested Rewrites
+8. Feature-to-Problem and Business-Value Mapping
+9. Acceptance Criteria Assessment
+10. KPI and Metrics Assessment
+11. Section-by-Section Scorecard
+12. Overall Score out of 10
+13. Readiness Verdict
+14. Prioritized Findings
 
-IMPORTANT RULES:
-- Do not assume missing information.
-- Do not invent requirements.
-- Clearly distinguish facts from recommendations.
-- Explain why each identified issue matters.
-- If a section has insufficient information, say so.
-- Use clear, professional English.
-- Make the analysis specific to the submitted PRD.
+For every prioritized finding include:
+- Priority: Critical, High, Medium, or Low
+- Exact PRD section or feature reference
+- Identified issue
+- Why it matters
+- Recommended fix
 
-PRD:
+15. Stakeholder Clarification Questions
+16. Final Recommendations
+
+IMPORTANT RULES
+
+- Never invent facts, customer research, or requirements.
+- Clearly distinguish PRD evidence from your assessment.
+- If information is missing, mark it as Not Provided.
+- Do not assume product-market fit is proven.
+- Do not confuse validation with verification.
+- Do not treat recommendations as existing requirements.
+- Do not give unsupported numerical scores.
+- Make the report specific to the submitted PRD.
+- Use professional, clear English.
+- If the PRD is short or incomplete, assess available
+  evidence honestly instead of fabricating details.
+
+PRD TO ASSESS:
+
 {prd}
 """
+
 
         with st.spinner("AI is analyzing your PRD..."):
             try:
