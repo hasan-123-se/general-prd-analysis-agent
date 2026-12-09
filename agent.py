@@ -169,6 +169,28 @@ Provide separate scores for:
 - Problem-Solution Alignment
 
 Calculate an overall score out of 10.
+
+SCORING ACCURACY RULES
+
+- Calculate the total by adding all ten dimension scores.
+- Divide the total by 10 to get the average out of 5.
+- Multiply the average by 2 to get the score out of 10.
+- Use the exact calculated score consistently everywhere.
+- Never show different overall scores in the heading,
+  scorecard, executive summary, or conclusion.
+- Verify the arithmetic before generating the final report.
+
+RECOMMENDATION ACCURACY RULES
+
+- Clearly label all proposed numbers and targets as
+  illustrative recommendations when they are not
+  supported by PRD evidence.
+- Never present suggested timelines as verified facts.
+- Do not call a timeline impossible without sufficient
+  evidence about team size, resources, and complexity.
+- Explain uncertainty and identify assumptions.
+- Separate existing PRD facts from proposed improvements.
+
 Use the average of the ten dimension scores,
 divided by 5 and multiplied by 10.
 Explain the calculation.
